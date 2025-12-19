@@ -1,0 +1,163 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  /* APP */
+  .app-container {
+    width: 100vw;
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 20px;
+  }
+  
+  
+  /* HEADER */
+  .header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #0f172a;
+  }
+  
+  /* TOOLBAR */
+  .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #4f6d82;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+  }
+  
+  /* SELECT */
+  .select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: #ffffff;
+    color: #0f172a;
+    min-width: 200px;
+    cursor: pointer;
+  }
+  
+  /* SPEED */
+  .toolbar label {
+    color: #ffffff;
+    font-size: 14px;
+  }
+  
+  .toolbar input[type="range"] {
+    accent-color: #ef4444;
+    cursor: pointer;
+  }
+  
+  /* BUTTONS */
+  .toolbar button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .toolbar button:first-of-type {
+    background: #2563eb;
+    color: #ffffff;
+  }
+  
+  .toolbar button.secondary {
+    background: #64748b;
+    color: #ffffff;
+  }
+  
+  .toolbar button:hover {
+    opacity: 0.9;
+  }
+  
+  /* GRID WRAPPER */
+  .grid-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  
+  /* GRID FULL WIDTH */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(60, 22px);
+    gap: 2px;
+    background: #e2e8f0;
+    padding: 12px;
+    border-radius: 12px;
+  }
+  
+  /* NODE */
+  .node {
+    width: 22px;
+    height: 22px;
+    background: #ffffff;
+    border-radius: 4px;
+    border: 1px solid #cbd5e1;
+  }
+  
+  /* STATES */
+  .node-start {
+    background: #22c55e;
+  }
+  
+  .node-end {
+    background: #ef4444;
+  }
+  
+  .node-wall {
+    background: #111827;
+  }
+  
+  .node.visited {
+    background: #93c5fd;
+  }
+  
+  .node.path {
+    background: #facc15;
+  }
+  
+
+  /* .node {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    background: #fff;
+    border: 1px solid #d0d7e2;
+  }
+  
+  .node.start {
+    background: #2ecc71;
+  }
+  
+  .node.end {
+    background: #e74c3c;
+  }
+  
+  .node.wall {
+    background: #34495e;
+  }
+  
+  .node.visited {
+    background: #74b9ff;
+    transition: background 0.3s;
+  }
+  
+  .node.path {
+    background: #f1c40f;
+  }
+   */
