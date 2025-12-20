@@ -16,18 +16,26 @@
   
   
   /* HEADER */
+  .header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+  
   .header h1 {
     font-size: 28px;
     font-weight: 700;
-    margin-bottom: 16px;
     color: #0f172a;
   }
+  
   
   /* TOOLBAR */
   .toolbar {
     display: flex;
     align-items: center;
-    gap: 16px;
+    justify-content: center;
+    gap: 40px;
     background: #4f6d82;
     padding: 14px 18px;
     border-radius: 10px;
@@ -111,15 +119,17 @@
   }
   
   /* STATES */
-  .node-start {
+  .node.start {
     background: #22c55e;
+    box-shadow: 0 0 8px rgba(34, 197, 94, 0.7);
   }
   
-  .node-end {
+  .node.end {
     background: #ef4444;
+    box-shadow: 0 0 8px rgba(239, 68, 68, 0.7);
   }
   
-  .node-wall {
+  .node.wall {
     background: #111827;
   }
   
@@ -131,33 +141,3 @@
     background: #facc15;
   }
   
-
-  /* .node {
-    width: 20px;
-    height: 20px;
-    border-radius: 4px;
-    background: #fff;
-    border: 1px solid #d0d7e2;
-  }
-  
-  .node.start {
-    background: #2ecc71;
-  }
-  
-  .node.end {
-    background: #e74c3c;
-  }
-  
-  .node.wall {
-    background: #34495e;
-  }
-  
-  .node.visited {
-    background: #74b9ff;
-    transition: background 0.3s;
-  }
-  
-  .node.path {
-    background: #f1c40f;
-  }
-   */

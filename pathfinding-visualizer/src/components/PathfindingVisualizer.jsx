@@ -126,16 +126,6 @@ export default function PathfindingVisualizer() {
     }
 
 
-    // ---------------- CLEAR WALLS ONLY ----------------
-    function clearWalls() {
-        const newGrid = grid.map(row =>
-            row.map(node => ({
-                ...node,
-                isWall: false,
-            }))
-        );
-        setGrid(newGrid);
-    }
 
     // ---------------- REFRESH GRID ----------------
     function refreshGrid() {
@@ -164,7 +154,7 @@ export default function PathfindingVisualizer() {
         <div className="app-container">
             {/* HEADER */}
             <div className="header">
-                <h1>Pathfinding Visualizer</h1>
+                <h1>PATHFINDING VISULIZATION</h1>
             </div>
 
             {/* TOOLBAR */}
@@ -191,11 +181,8 @@ export default function PathfindingVisualizer() {
                 />
 
                 <button onClick={visualize}>Visualize</button>
-                <button className="secondary" onClick={clearVisuals}>
-                    Clear Path
-                </button>
                 <button className="secondary" onClick={refreshGrid}>
-                    Refresh Grid
+                    Refresh
                 </button>
             </div>
 
