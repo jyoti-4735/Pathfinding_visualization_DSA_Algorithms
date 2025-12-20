@@ -7,6 +7,7 @@ import { dfs } from "../algorithms/dfs";
 import { dijkstra, getShortestPath } from "../algorithms/dijkstra";
 import { astar } from "../algorithms/astar";
 
+
 const ROWS = 30 ;
 const COLS = 60;
 const START_ROW = 15;
