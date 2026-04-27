@@ -1,10 +1,3 @@
-Got it 👍
-You want your **README.md to look like this dark, clean, professional GitHub-style documentation**, similar to the screenshot you shared.
-
-Below is an **updated README.md** for your **Pathfinding Visualizer**, written in the **same structure, tone, and formatting style** as that example.
-
----
-
 ## 📘 README.md (GitHub-styled)
 
 ````md
